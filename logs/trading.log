@@ -1,0 +1,12 @@
+2026-05-21 02:01:33,250 - INFO - Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-05-21 02:01:34,509 - ERROR - Order failed: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-05-21 02:01:53,134 - INFO - Placing order: BTCUSDT SELL LIMIT qty=0.001 price=120000
+2026-05-21 02:01:54,121 - ERROR - Order failed: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-05-21 02:02:02,944 - INFO - Placing order: BTCUSDT SELL LIMIT qty=0.001 price=120000
+2026-05-21 02:02:03,759 - ERROR - Order failed: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-05-21 02:05:09,014 - INFO - Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-05-21 02:05:09,954 - ERROR - Order failed: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-05-21 02:05:46,040 - INFO - Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-05-21 02:05:46,802 - ERROR - Order failed: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-05-21 02:07:49,850 - INFO - Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-05-21 02:07:50,903 - INFO - Order response: {'orderId': 13169575664, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ919534de7373996d1a594b', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779309452899}

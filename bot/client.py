@@ -1,8 +1,8 @@
 from binance.client import Client
 import time
 
-API_KEY = "IKYfplcHarRtYbU7RG9kFkJEV7gIDm2A5xvjuzZAuVoJ8oXoAjmE54eCTlW0PTEn"
-API_SECRET = "yC0PyCAGfTV6LMzj99jChVDGiRu0gt7EXnzPG3tdrFj53SdwiNbZ51hEAxMu5TXj"
+API_KEY = "YOUR_API_KEY"
+API_SECRET = "YOUR_SECRET_KEY"
 
 client = Client(API_KEY, API_SECRET)
 
